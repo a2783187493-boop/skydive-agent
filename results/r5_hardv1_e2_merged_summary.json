@@ -1,0 +1,67 @@
+{
+ "series": "r5_hardv1",
+ "shards": 1,
+ "single_endpoint": true,
+ "endpoint": "node5:18083 (5060Ti 8G)",
+ "workers": 1,
+ "n_tasks": 16,
+ "n_success": 16,
+ "success_rate": 1.0,
+ "wall_s": 521.1,
+ "steps_total": 220,
+ "per_category": {
+  "hard_cross": {
+   "n": 3,
+   "success": 3,
+   "rate": 1.0,
+   "avg_steps": 22.67,
+   "avg_latency_s": 53.92
+  },
+  "hard_calc": {
+   "n": 3,
+   "success": 3,
+   "rate": 1.0,
+   "avg_steps": 19.0,
+   "avg_latency_s": 63.65
+  },
+  "hard_recovery": {
+   "n": 3,
+   "success": 3,
+   "rate": 1.0,
+   "avg_steps": 12.33,
+   "avg_latency_s": 29.33
+  },
+  "hard_restraint": {
+   "n": 4,
+   "success": 4,
+   "rate": 1.0,
+   "avg_steps": 7.5,
+   "avg_latency_s": 8.59
+  },
+  "hard_scroll": {
+   "n": 1,
+   "success": 1,
+   "rate": 1.0,
+   "avg_steps": 11.0,
+   "avg_latency_s": 13.08
+  },
+  "hard_settings": {
+   "n": 2,
+   "success": 2,
+   "rate": 1.0,
+   "avg_steps": 8.5,
+   "avg_latency_s": 16.33
+  }
+ },
+ "failure_categories": {},
+ "parts": [
+  {
+   "run_id": "r5_hardv1_e2",
+   "n": 16,
+   "ok": 16,
+   "wall_s": 521.1
+  }
+ ],
+ "fails": [],
+ "vetoed": []
+}

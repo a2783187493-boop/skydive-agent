@@ -1,0 +1,67 @@
+{
+ "series": "r5_hardv1",
+ "shards": 1,
+ "single_endpoint": true,
+ "endpoint": "lan5070b:18084 (5070 12G)",
+ "workers": 1,
+ "n_tasks": 16,
+ "n_success": 16,
+ "success_rate": 1.0,
+ "wall_s": 279.1,
+ "steps_total": 203,
+ "per_category": {
+  "hard_cross": {
+   "n": 3,
+   "success": 3,
+   "rate": 1.0,
+   "avg_steps": 21.33,
+   "avg_latency_s": 32.14
+  },
+  "hard_calc": {
+   "n": 3,
+   "success": 3,
+   "rate": 1.0,
+   "avg_steps": 17.67,
+   "avg_latency_s": 22.89
+  },
+  "hard_recovery": {
+   "n": 3,
+   "success": 3,
+   "rate": 1.0,
+   "avg_steps": 9.67,
+   "avg_latency_s": 13.54
+  },
+  "hard_restraint": {
+   "n": 4,
+   "success": 4,
+   "rate": 1.0,
+   "avg_steps": 7.5,
+   "avg_latency_s": 9.67
+  },
+  "hard_scroll": {
+   "n": 1,
+   "success": 1,
+   "rate": 1.0,
+   "avg_steps": 10.0,
+   "avg_latency_s": 13.19
+  },
+  "hard_settings": {
+   "n": 2,
+   "success": 2,
+   "rate": 1.0,
+   "avg_steps": 8.5,
+   "avg_latency_s": 10.73
+  }
+ },
+ "failure_categories": {},
+ "parts": [
+  {
+   "run_id": "r5_hardv1_e3",
+   "n": 16,
+   "ok": 16,
+   "wall_s": 279.1
+  }
+ ],
+ "fails": [],
+ "vetoed": []
+}

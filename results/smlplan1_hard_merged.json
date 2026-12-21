@@ -1,0 +1,106 @@
+{
+ "run_id": "smlplan1_hard_merged",
+ "planner": "Qwen3.5-0.8B (5090 vLLM smlplan)",
+ "n": 16,
+ "n_ok": 0,
+ "success_rate": 0.0,
+ "note": "h1-h15 with --grounder solfan (grounder_calls=0); h16 rerun --grounder none (dead Solfan :8790 hung fallback)",
+ "tasks": {
+  "h1": {
+   "success": false,
+   "steps_used": 40,
+   "max_steps": 40,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h2": {
+   "success": false,
+   "steps_used": 33,
+   "max_steps": 33,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h3": {
+   "success": false,
+   "steps_used": 31,
+   "max_steps": 31,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h4": {
+   "success": false,
+   "steps_used": 22,
+   "max_steps": 22,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h5": {
+   "success": false,
+   "steps_used": 24,
+   "max_steps": 24,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h6": {
+   "success": false,
+   "steps_used": 22,
+   "max_steps": 22,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h7": {
+   "success": false,
+   "steps_used": 17,
+   "max_steps": 17,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h8": {
+   "success": false,
+   "steps_used": 20,
+   "max_steps": 20,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h9": {
+   "success": false,
+   "steps_used": 18,
+   "max_steps": 18,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h10": {
+   "success": false,
+   "steps_used": 11,
+   "max_steps": 11,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h11": {
+   "success": false,
+   "steps_used": 17,
+   "max_steps": 17,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h12": {
+   "success": false,
+   "steps_used": 22,
+   "max_steps": 22,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h13": {
+   "success": false,
+   "steps_used": 11,
+   "max_steps": 11,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h14": {
+   "success": false,
+   "steps_used": 17,
+   "max_steps": 17,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h15": {
+   "success": false,
+   "steps_used": 15,
+   "max_steps": 15,
+   "failure_category": "max_steps_exceeded"
+  },
+  "h16": {
+   "success": false,
+   "steps_used": 17,
+   "max_steps": 17,
+   "failure_category": "max_steps_exceeded"
+  }
+ }
+}
