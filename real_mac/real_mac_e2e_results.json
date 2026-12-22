@@ -1,0 +1,267 @@
+{
+ "ts": "2026-12-22 11:51:25",
+ "app": "Calculator (real macOS app; System Events real clicks on AX-first elements)",
+ "n_tasks": 2,
+ "n_success": 2,
+ "success_pct": 100.0,
+ "n_steps": 10,
+ "step_see_to_click_p50_ms": 1645.5,
+ "step_see_to_click_p95_ms": 3013.8,
+ "tasks": [
+  {
+   "name": "calc_7x8",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "qwen",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 2377.8,
+     "exec_ms": 820.76,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "全部清除"
+    },
+    {
+     "instruction": "点击 7",
+     "route": "qwen",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 3013.8,
+     "exec_ms": 278.35,
+     "click_point": [
+      1380.0,
+      771.0
+     ],
+     "click_point_local": [
+      34.0,
+      211.0
+     ],
+     "target_text": "7",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "7"
+    },
+    {
+     "instruction": "点击 乘",
+     "route": "qwen",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 880.8,
+     "exec_ms": 250.57,
+     "click_point": [
+      1542.0,
+      771.0
+     ],
+     "click_point_local": [
+      196.0,
+      211.0
+     ],
+     "target_text": "乘",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "乘"
+    },
+    {
+     "instruction": "点击 8",
+     "route": "qwen",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1260.8,
+     "exec_ms": 239.41,
+     "click_point": [
+      1434.0,
+      771.0
+     ],
+     "click_point_local": [
+      88.0,
+      211.0
+     ],
+     "target_text": "8",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "8"
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 681.2,
+     "exec_ms": 322.7,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "等于"
+    }
+   ],
+   "expect": "56",
+   "success": true,
+   "display_texts": [
+    "• • c",
+    "9",
+    "6",
+    "З",
+    "•",
+    "7×8",
+    "56",
+    "AC",
+    "7",
+    "8",
+    "4",
+    "5",
+    "2"
+   ]
+  },
+  {
+   "name": "calc_9plus6",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "qwen",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1566.5,
+     "exec_ms": 370.83,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "全部清除"
+    },
+    {
+     "instruction": "点击 9",
+     "route": "qwen",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 2091.7,
+     "exec_ms": 259.87,
+     "click_point": [
+      1488.0,
+      771.0
+     ],
+     "click_point_local": [
+      142.0,
+      211.0
+     ],
+     "target_text": "9",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "9"
+    },
+    {
+     "instruction": "点击 加",
+     "route": "qwen",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1645.5,
+     "exec_ms": 243.0,
+     "click_point": [
+      1542.0,
+      879.0
+     ],
+     "click_point_local": [
+      196.0,
+      319.0
+     ],
+     "target_text": "加",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "加"
+    },
+    {
+     "instruction": "点击 6",
+     "route": "qwen",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 2091.0,
+     "exec_ms": 253.87,
+     "click_point": [
+      1488.0,
+      825.0
+     ],
+     "click_point_local": [
+      142.0,
+      265.0
+     ],
+     "target_text": "6",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "6"
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 632.2,
+     "exec_ms": 266.79,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null,
+     "selected": "等于"
+    }
+   ],
+   "expect": "15",
+   "success": true,
+   "display_texts": [
+    "7",
+    "4",
+    "AC",
+    "8",
+    "5",
+    "9+6",
+    "15",
+    "9",
+    "6",
+    "З",
+    "="
+   ]
+  }
+ ],
+ "caveats": "pilot n=2 scripted arithmetic tasks (10 real clicks); per-step instruction given explicitly, not autonomous multi-step planning; element source is AX-first (accessibility tree) with Qwen/Rule picker; real clicks via System Events; not yet an OCR-only/retry-recovery benchmark; small n -> KPI applies n/20 sample-size discount",
+ "real_click_backend": "osascript / System Events click at global logical coordinates (verified; CG helper events did not register on this host)",
+ "element_source": "AX-first AX tree buttons + Qwen/Rule selector (no OCR perception in this pilot)"
+}

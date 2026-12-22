@@ -6,7 +6,7 @@
 [![verify-before-done](https://img.shields.io/badge/verify--before--done-%2B2.83pt-16a34a.svg)](#headline-results)
 [![OSWorld small39](https://img.shields.io/badge/OSWorld%20small39-9%2F39%20baseline-6b7280.svg)](#osworld-small39-a-negative-result-line)
 
-**A multi-step GUI agent loop with guards, a synthetic headless desktop (MockOS) regression suite, a 16-task hard suite and an OSWorld adapter — self-reported 98.25% on synthetic clean MockOS 51 (N=28) and 16/16 on synthetic MockOS-Hard; real-environment OSWorld small39 baseline was 9/39 = 23.1% (stop-loss).**
+**A multi-step GUI agent loop with guards, a synthetic headless desktop (MockOS) regression suite, a 16-task hard suite and an OSWorld adapter — self-reported 98.25% on synthetic clean MockOS 51 (N=28) and 16/16 on synthetic MockOS-Hard; real-environment OSWorld small39 baseline was 9/39 = 23.1% (stop-loss); real macOS multi-step (2026-12-22): 20/20 scripted per-step tasks (all RuleSelector fast-path, 97 real clicks) + 2/2 Qwen-routed pilot — narrow per-step scope, not autonomous planning.**
 
 The loop: text or screenshot observation → planner LLM emits one JSON action → an executor resolves
 `click(target)` (AX-first local resolver, vision-grounder fallback) → env action → feedback + memory →
@@ -14,7 +14,7 @@ guards → `done` → **exact predicate over ground-truth environment state** (n
 Everything here is evaluation harness code; results are self-reported from our own runs, and the
 negative results (small planner 0/16, OSWorld stop-loss) are kept in the repo next to the wins.
 
-> **Honest status (2026-12-22):** MockOS and MockOS-Hard are synthetic regression environments, not evidence of real-world generalization. Real-environment multi-step evidence is limited to OSWorld small39 (9/39 = 23.1% baseline) and was stopped; no real macOS multi-step success-rate/p95 has been measured yet.
+> **Honest status (2026-12-22):** MockOS and MockOS-Hard are synthetic regression environments, not evidence of real-world generalization. Real-environment multi-step evidence: OSWorld small39 baseline 9/39 = 23.1% (fix1 combined 10/39 = 25.6%; line stopped); a narrow real macOS per-step pilot/bench (Calculator + Safari local counter fixture) — **20/20 task scripted bench** (97 real System Events clicks, all RuleSelector fast-path, OCR/AX post-task verification; step p50 1122.3 ms / p95 1656.9 ms) and **2/2 Qwen-routed pilot** (p50 1645.5 ms / p95 3013.8 ms). These use explicit per-step instructions, not autonomous goal planning; sample sizes and app diversity are small, and results are self-reported.
 
 ![demo](demo/demo.gif)
 
@@ -64,6 +64,36 @@ self-evaluated on our own endpoints (see [Honest limitations](#honest-limitation
 | MockOS-Hard | 16 tasks | Qwen3.5-0.8B planner control (pre-registered) | 16 | **0/16 = 0%** |
 | OSWorld v1 | small39 | baseline → fix1 / fix2 / fix3 | 39 → 26 / 26 / 4 | **9/39** → 1/26 · 1/26 · 1/4 |
 | OSWorld v1 | small39 | `glm-5.4` planner on the fix2 harness | 22 (4 not run) | **0/22** |
+| Real macOS | Calculator + Safari fixture | scripted per-step bench (12 AX-first + 8 OCR; 97 real clicks, all rule fast-path) | 20 tasks / 97 steps | **20/20 = 100%** |
+| Real macOS | Calculator | Qwen/Rule pilot (AX-first, 10 real clicks) | 2 tasks / 10 steps | **2/2 = 100%** |
+
+## Real macOS multi-step: pilot + scripted bench (2026-12-22)
+
+These are as-run scripts against a local macOS streaming pipeline (`skydive_pipeline`: window capture,
+Vision OCR / AX tree, SoM, Qwen4/Rule picker, confirmation gate, real System Events clicks). They are
+**not turnkey** and were run on one Mac Studio (M1 Max).
+
+- **`real_mac/real_mac_e2e_bench.py`** — 20 independent tasks: 12 Calculator arithmetic sequences
+  (AX-first; Chinese-localized AX button labels) + 8 Safari local counter-fixture sequences
+  (`real_mac/fixtures/e2e_counter.html`, OCR SoM). Every step is a real capture → selector → real
+  click → post-task OCR verification of the actual app display (`56`, `Total: 6`, ...).
+  Result `real_mac/real_mac_e2e_bench.json`: **20/20 tasks**, 97 steps, **97/97 RuleSelector fast-path
+  hits** (instructions were explicit per-step labels), all executed with real System Events clicks
+  (no simulated clicks), step see→click **p50 1122.3 ms / p95 1656.9 ms**, wall 165.9 s.
+  Scope caveat: explicit per-step instructions, two apps, one local HTML fixture, single-lab, n=20;
+  this measures real-app execution + perception/verification, **not** model-selection generalization or
+  autonomous multi-step planning.
+- **`real_mac/real_mac_e2e_pilot.py`** — 2 Calculator tasks with Qwen-routed single-character
+  selections (AX-first, 10 real clicks): **2/2**, p50 1645.5 ms / p95 3013.8 ms. Result
+  `real_mac/real_mac_e2e_pilot.json` / `real_mac/real_mac_e2e_results.json`.
+- **Two pipeline bugs found and fixed during this work:** (1) window-pinned element coordinates were
+  window-relative but clicks were sent as screen-global — now `(wx, wy)` origin is added and the
+  window's pid is activated before input; (2) the CG helper `skydive_cg` moved the cursor but its
+  clicks did not register on this macOS host — the `auto` backend now uses System Events `click at`
+  (verified real), with CG only as explicit fallback. Consequently the earlier 2026-12-21
+  "real-window 18/20 = 90%" figure is **not** a real-click success rate: it was single-step predicted
+  position matching against OCR boxes before these fixes (kept in that repo's history only as a
+  caveated latency reference).
 
 ## The agent loop
 
@@ -414,6 +444,9 @@ skydive-agent/
 ├── results/
 │   ├── r5_hardv1_e{1,2,3,5,6,7}_merged_summary.json   guards-v1 ablation, 6 endpoints, 16/16 each
 │   └── smlplan1_hard_merged.json                     Qwen3.5-0.8B planner, 0/16
+├── real_mac/                    real macOS multi-step pilot + scripted bench (as-run scripts; needs local skydive_pipeline)
+│   ├── real_mac_e2e_bench.py · real_mac_e2e_pilot.py · fixtures/e2e_counter.html
+│   └── real_mac_e2e_bench.json · real_mac_e2e_pilot.json · real_mac_e2e_results.json
 ├── osworld/                     OSWorld v1 adapter (UTM-QEMU ARM VM; needs numpy + OSWorld checkout)
 │   ├── vmctl.py · utmqemu_provider.py · utmqemu__init__.py     VM control + OSWorld provider
 │   ├── skydive_agent.py         AX observer / AXResolver / _snap_table_cell_coords → pyautogui
@@ -465,6 +498,11 @@ skydive-agent/
 - **Grounder and planner are local models.** Runs used Qwen4-35B-A3B (`reasoning_effort=none`) and the 0.8B
   Solfan grounder; one OSWorld arm used Vectide `glm-5.4` (0/22, with the AX bug caveat). Nothing here claims
   behaviour for other planners.
+- **Real macOS bench is narrow and scripted.** 20/20 uses explicit per-step click instructions, two
+  apps (Calculator + a local Safari counter fixture), and all 97 steps hit the deterministic rule fast
+  path; it does not measure autonomous planning or free-form Qwen selection (n=2 pilot only), and
+  post-task verification uses OCR of the display (not accessibility state). Treat it as an execution/
+  verification sanity check, not evidence of general computer-use capability.
 - **OSWorld results are small and stopped early.** fix1/fix2 are 1/26, fix3 is 1/4 (not expanded), `glm-5.4`
   is 0/22 (4 not run, quota + stop-loss). The numbers are directional, not precise. The AX coordinate bug
   means 0/22 should not be read as "planner size doesn't matter".

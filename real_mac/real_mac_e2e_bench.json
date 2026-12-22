@@ -1,0 +1,2457 @@
+{
+ "ts": "2026-12-22 12:04:27",
+ "app": "real macOS apps (Calculator + Safari) via AX-first/OCR, real System Events clicks",
+ "n_tasks": 20,
+ "n_success": 20,
+ "success_pct": 100.0,
+ "n_steps": 97,
+ "step_see_to_click_p50_ms": 1122.3,
+ "step_see_to_click_p95_ms": 1656.9,
+ "wall_s": 165.9,
+ "by_app": {
+  "Calculator": {
+   "n": 12,
+   "ok": 12
+  },
+  "Safari": {
+   "n": 8,
+   "ok": 8
+  }
+ },
+ "by_route": {
+  "rule": 97
+ },
+ "tasks": [
+  {
+   "id": "calc_7x8",
+   "app": "Calculator",
+   "expect": "56",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "• • c",
+    "9",
+    "6",
+    "З",
+    "•",
+    "7×8",
+    "56",
+    "AC",
+    "7",
+    "8",
+    "4",
+    "5",
+    "2"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912113714.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1197.0,
+     "exec_ms": 507.68,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 7",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 906.2,
+     "exec_ms": 234.21,
+     "click_point": [
+      1380.0,
+      771.0
+     ],
+     "click_point_local": [
+      34.0,
+      211.0
+     ],
+     "target_text": "7",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 乘",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 908.6,
+     "exec_ms": 241.89,
+     "click_point": [
+      1542.0,
+      771.0
+     ],
+     "click_point_local": [
+      196.0,
+      211.0
+     ],
+     "target_text": "乘",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 8",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 899.4,
+     "exec_ms": 213.81,
+     "click_point": [
+      1434.0,
+      771.0
+     ],
+     "click_point_local": [
+      88.0,
+      211.0
+     ],
+     "target_text": "8",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 935.7,
+     "exec_ms": 267.94,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_9plus6",
+   "app": "Calculator",
+   "expect": "15",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "7",
+    "4",
+    "AC",
+    "8",
+    "5",
+    "9+6",
+    "15",
+    "9",
+    "6",
+    "З",
+    "="
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912121248.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1112.3,
+     "exec_ms": 462.66,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 9",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 863.5,
+     "exec_ms": 209.94,
+     "click_point": [
+      1488.0,
+      771.0
+     ],
+     "click_point_local": [
+      142.0,
+      211.0
+     ],
+     "target_text": "9",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 加",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 872.8,
+     "exec_ms": 215.16,
+     "click_point": [
+      1542.0,
+      879.0
+     ],
+     "click_point_local": [
+      196.0,
+      319.0
+     ],
+     "target_text": "加",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 6",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 883.3,
+     "exec_ms": 210.86,
+     "click_point": [
+      1488.0,
+      825.0
+     ],
+     "click_point_local": [
+      142.0,
+      265.0
+     ],
+     "target_text": "6",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1626.6,
+     "exec_ms": 228.9,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_5x4",
+   "app": "Calculator",
+   "expect": "20",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "• • •",
+    "9",
+    "6",
+    "З",
+    "5×4",
+    "20",
+    "AC",
+    "7",
+    "8",
+    "4",
+    "5",
+    "2"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912128176.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1152.8,
+     "exec_ms": 497.48,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 5",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 883.5,
+     "exec_ms": 212.73,
+     "click_point": [
+      1434.0,
+      825.0
+     ],
+     "click_point_local": [
+      88.0,
+      265.0
+     ],
+     "target_text": "5",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 乘",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 874.1,
+     "exec_ms": 215.85,
+     "click_point": [
+      1542.0,
+      771.0
+     ],
+     "click_point_local": [
+      196.0,
+      211.0
+     ],
+     "target_text": "乘",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 4",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 922.6,
+     "exec_ms": 236.26,
+     "click_point": [
+      1380.0,
+      825.0
+     ],
+     "click_point_local": [
+      34.0,
+      265.0
+     ],
+     "target_text": "4",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 889.8,
+     "exec_ms": 225.73,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_8plus7",
+   "app": "Calculator",
+   "expect": "15",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "7",
+    "4",
+    "AC",
+    "8",
+    "5",
+    "2",
+    "9",
+    "6",
+    "З",
+    "8+7",
+    "15",
+    "="
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912135177.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1144.2,
+     "exec_ms": 451.01,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 8",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 912.8,
+     "exec_ms": 262.31,
+     "click_point": [
+      1434.0,
+      771.0
+     ],
+     "click_point_local": [
+      88.0,
+      211.0
+     ],
+     "target_text": "8",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 加",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 904.7,
+     "exec_ms": 213.98,
+     "click_point": [
+      1542.0,
+      879.0
+     ],
+     "click_point_local": [
+      196.0,
+      319.0
+     ],
+     "target_text": "加",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 7",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 920.0,
+     "exec_ms": 254.84,
+     "click_point": [
+      1380.0,
+      771.0
+     ],
+     "click_point_local": [
+      34.0,
+      211.0
+     ],
+     "target_text": "7",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 946.7,
+     "exec_ms": 241.08,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_6x6",
+   "app": "Calculator",
+   "expect": "36",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "•",
+    "7",
+    "4",
+    "5",
+    "2",
+    "6",
+    "З",
+    "6×6",
+    "36",
+    "="
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912142042.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1122.3,
+     "exec_ms": 470.27,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 6",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 935.4,
+     "exec_ms": 231.45,
+     "click_point": [
+      1488.0,
+      825.0
+     ],
+     "click_point_local": [
+      142.0,
+      265.0
+     ],
+     "target_text": "6",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 乘",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 915.4,
+     "exec_ms": 216.91,
+     "click_point": [
+      1542.0,
+      771.0
+     ],
+     "click_point_local": [
+      196.0,
+      211.0
+     ],
+     "target_text": "乘",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 6",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 864.7,
+     "exec_ms": 222.64,
+     "click_point": [
+      1488.0,
+      825.0
+     ],
+     "click_point_local": [
+      142.0,
+      265.0
+     ],
+     "target_text": "6",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 855.2,
+     "exec_ms": 211.84,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_9x9",
+   "app": "Calculator",
+   "expect": "81",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "• •",
+    "AC",
+    "7",
+    "8",
+    "4",
+    "5",
+    "9",
+    "6",
+    "З",
+    "9×9",
+    "81",
+    "="
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912148958.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1168.5,
+     "exec_ms": 503.74,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 9",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 867.5,
+     "exec_ms": 213.37,
+     "click_point": [
+      1488.0,
+      771.0
+     ],
+     "click_point_local": [
+      142.0,
+      211.0
+     ],
+     "target_text": "9",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 乘",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 917.2,
+     "exec_ms": 236.08,
+     "click_point": [
+      1542.0,
+      771.0
+     ],
+     "click_point_local": [
+      196.0,
+      211.0
+     ],
+     "target_text": "乘",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 9",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 877.4,
+     "exec_ms": 206.41,
+     "click_point": [
+      1488.0,
+      771.0
+     ],
+     "click_point_local": [
+      142.0,
+      211.0
+     ],
+     "target_text": "9",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 875.7,
+     "exec_ms": 223.33,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_4x8",
+   "app": "Calculator",
+   "expect": "32",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "• • •",
+    "AC",
+    "7",
+    "8",
+    "4",
+    "5",
+    "2",
+    "%",
+    "9",
+    "З",
+    "•",
+    "4×8",
+    "32",
+    "="
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912156644.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1123.3,
+     "exec_ms": 464.56,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 4",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 887.3,
+     "exec_ms": 226.01,
+     "click_point": [
+      1380.0,
+      825.0
+     ],
+     "click_point_local": [
+      34.0,
+      265.0
+     ],
+     "target_text": "4",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 乘",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 905.5,
+     "exec_ms": 220.28,
+     "click_point": [
+      1542.0,
+      771.0
+     ],
+     "click_point_local": [
+      196.0,
+      211.0
+     ],
+     "target_text": "乘",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 8",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 892.4,
+     "exec_ms": 226.79,
+     "click_point": [
+      1434.0,
+      771.0
+     ],
+     "click_point_local": [
+      88.0,
+      211.0
+     ],
+     "target_text": "8",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 904.7,
+     "exec_ms": 240.74,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_7plus9",
+   "app": "Calculator",
+   "expect": "16",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "• • •",
+    "7",
+    "4",
+    "AC",
+    "8",
+    "5",
+    "2",
+    "%",
+    "9",
+    "З",
+    "•",
+    "7+9",
+    "16",
+    "+"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912163714.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1217.9,
+     "exec_ms": 522.15,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 7",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 888.3,
+     "exec_ms": 217.99,
+     "click_point": [
+      1380.0,
+      771.0
+     ],
+     "click_point_local": [
+      34.0,
+      211.0
+     ],
+     "target_text": "7",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 加",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 890.6,
+     "exec_ms": 206.87,
+     "click_point": [
+      1542.0,
+      879.0
+     ],
+     "click_point_local": [
+      196.0,
+      319.0
+     ],
+     "target_text": "加",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 9",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 891.2,
+     "exec_ms": 223.05,
+     "click_point": [
+      1488.0,
+      771.0
+     ],
+     "click_point_local": [
+      142.0,
+      211.0
+     ],
+     "target_text": "9",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 980.5,
+     "exec_ms": 311.36,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_8x5",
+   "app": "Calculator",
+   "expect": "40",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "• •",
+    "AC",
+    "7",
+    "8",
+    "4",
+    "5",
+    "2",
+    "9",
+    "6",
+    "З",
+    "8×5",
+    "40",
+    "="
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912170901.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1110.7,
+     "exec_ms": 461.43,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 8",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1095.2,
+     "exec_ms": 215.1,
+     "click_point": [
+      1434.0,
+      771.0
+     ],
+     "click_point_local": [
+      88.0,
+      211.0
+     ],
+     "target_text": "8",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 乘",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 915.2,
+     "exec_ms": 226.24,
+     "click_point": [
+      1542.0,
+      771.0
+     ],
+     "click_point_local": [
+      196.0,
+      211.0
+     ],
+     "target_text": "乘",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 5",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 903.5,
+     "exec_ms": 213.83,
+     "click_point": [
+      1434.0,
+      825.0
+     ],
+     "click_point_local": [
+      88.0,
+      265.0
+     ],
+     "target_text": "5",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 965.6,
+     "exec_ms": 226.37,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_6plus6",
+   "app": "Calculator",
+   "expect": "12",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "• •",
+    "%",
+    "9",
+    "6",
+    "З",
+    "6+6",
+    "12",
+    "AC",
+    "7",
+    "8",
+    "4",
+    "5",
+    "2"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912178189.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1143.7,
+     "exec_ms": 506.56,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 6",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 903.1,
+     "exec_ms": 227.1,
+     "click_point": [
+      1488.0,
+      825.0
+     ],
+     "click_point_local": [
+      142.0,
+      265.0
+     ],
+     "target_text": "6",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 加",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 927.4,
+     "exec_ms": 241.6,
+     "click_point": [
+      1542.0,
+      879.0
+     ],
+     "click_point_local": [
+      196.0,
+      319.0
+     ],
+     "target_text": "加",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 6",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 979.2,
+     "exec_ms": 215.32,
+     "click_point": [
+      1488.0,
+      825.0
+     ],
+     "click_point_local": [
+      142.0,
+      265.0
+     ],
+     "target_text": "6",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 901.2,
+     "exec_ms": 224.26,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_9x7",
+   "app": "Calculator",
+   "expect": "63",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "• •",
+    "9",
+    "6",
+    "З",
+    "9×7",
+    "63",
+    "AC",
+    "7",
+    "8",
+    "4",
+    "5",
+    "2"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912185618.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1162.8,
+     "exec_ms": 479.97,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 9",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1331.9,
+     "exec_ms": 225.82,
+     "click_point": [
+      1488.0,
+      771.0
+     ],
+     "click_point_local": [
+      142.0,
+      211.0
+     ],
+     "target_text": "9",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 乘",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 888.1,
+     "exec_ms": 220.23,
+     "click_point": [
+      1542.0,
+      771.0
+     ],
+     "click_point_local": [
+      196.0,
+      211.0
+     ],
+     "target_text": "乘",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 7",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 915.1,
+     "exec_ms": 234.39,
+     "click_point": [
+      1380.0,
+      771.0
+     ],
+     "click_point_local": [
+      34.0,
+      211.0
+     ],
+     "target_text": "7",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 937.7,
+     "exec_ms": 243.9,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "calc_8x8",
+   "app": "Calculator",
+   "expect": "64",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    "• • c",
+    "AC",
+    "7",
+    "8",
+    "4",
+    "5",
+    "9",
+    "6",
+    "З",
+    "8×8",
+    "64",
+    "="
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8406_1797912192495.png",
+   "steps": [
+    {
+     "instruction": "点击全部清除",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1125.4,
+     "exec_ms": 478.5,
+     "click_point": [
+      1434.0,
+      717.0
+     ],
+     "click_point_local": [
+      88.0,
+      157.0
+     ],
+     "target_text": "全部清除",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 8",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 864.0,
+     "exec_ms": 219.02,
+     "click_point": [
+      1434.0,
+      771.0
+     ],
+     "click_point_local": [
+      88.0,
+      211.0
+     ],
+     "target_text": "8",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 乘",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 869.5,
+     "exec_ms": 212.7,
+     "click_point": [
+      1542.0,
+      771.0
+     ],
+     "click_point_local": [
+      196.0,
+      211.0
+     ],
+     "target_text": "乘",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 8",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 912.3,
+     "exec_ms": 242.6,
+     "click_point": [
+      1434.0,
+      771.0
+     ],
+     "click_point_local": [
+      88.0,
+      211.0
+     ],
+     "target_text": "8",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "点击 等于",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 901.2,
+     "exec_ms": 233.46,
+     "click_point": [
+      1542.0,
+      933.0
+     ],
+     "click_point_local": [
+      196.0,
+      373.0
+     ],
+     "target_text": "等于",
+     "target_source": "ax",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "saf_1_2_3",
+   "app": "Safari",
+   "expect": "6",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    ".•••.",
+    "Add One",
+    "file://~/claude-code/scratch/pipeline/results/",
+    "E2E Counter",
+    "Total: 6",
+    "Add Two",
+    "Add Three",
+    "Add Five",
+    "• +O",
+    "Clear Total"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8420_1797912207029.png",
+   "steps": [
+    {
+     "instruction": "Click Clear Total",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1596.8,
+     "exec_ms": 572.93,
+     "click_point": [
+      1735.1,
+      444.0
+     ],
+     "click_point_local": [
+      1117.1,
+      353.0
+     ],
+     "target_text": "Clear Total",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add One",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1248.9,
+     "exec_ms": 283.96,
+     "click_point": [
+      810.4,
+      444.3
+     ],
+     "click_point_local": [
+      192.4,
+      353.3
+     ],
+     "target_text": "Add One",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1205.9,
+     "exec_ms": 226.99,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Three",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1154.9,
+     "exec_ms": 214.79,
+     "click_point": [
+      1267.6,
+      441.2
+     ],
+     "click_point_local": [
+      649.6,
+      350.2
+     ],
+     "target_text": "Add Three",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "saf_5_5",
+   "app": "Safari",
+   "expect": "10",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    ".•••.",
+    "• +O",
+    "¡QX BRiASU HE BB",
+    "E2E Counter",
+    "Total: 10",
+    "Add One",
+    "file://~/claude-code/scratch/pipeline/results/",
+    "Add Two",
+    "Add Three",
+    "Add Five",
+    "Clear Total"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8420_1797912212683.png",
+   "steps": [
+    {
+     "instruction": "Click Clear Total",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1374.0,
+     "exec_ms": 460.19,
+     "click_point": [
+      1735.2,
+      443.5
+     ],
+     "click_point_local": [
+      1117.2,
+      352.5
+     ],
+     "target_text": "Clear Total",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Five",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1156.9,
+     "exec_ms": 214.71,
+     "click_point": [
+      1500.3,
+      442.2
+     ],
+     "click_point_local": [
+      882.3,
+      351.2
+     ],
+     "target_text": "Add Five",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Five",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1216.4,
+     "exec_ms": 210.67,
+     "click_point": [
+      1500.3,
+      442.2
+     ],
+     "click_point_local": [
+      882.3,
+      351.2
+     ],
+     "target_text": "Add Five",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "saf_3_3_3",
+   "app": "Safari",
+   "expect": "9",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    ".•••.",
+    "Add One",
+    "file://~/claude-code/scratch/pipeline/results/",
+    "E2E Counter",
+    "Total: 9",
+    "Add Two",
+    "Add Three",
+    "Add Five",
+    "• +O",
+    "Clear Total"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8420_1797912220389.png",
+   "steps": [
+    {
+     "instruction": "Click Clear Total",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1345.7,
+     "exec_ms": 448.32,
+     "click_point": [
+      1735.1,
+      443.2
+     ],
+     "click_point_local": [
+      1117.1,
+      352.2
+     ],
+     "target_text": "Clear Total",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Three",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1178.7,
+     "exec_ms": 215.63,
+     "click_point": [
+      1267.6,
+      441.2
+     ],
+     "click_point_local": [
+      649.6,
+      350.2
+     ],
+     "target_text": "Add Three",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Three",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1918.5,
+     "exec_ms": 220.41,
+     "click_point": [
+      1267.6,
+      441.2
+     ],
+     "click_point_local": [
+      649.6,
+      350.2
+     ],
+     "target_text": "Add Three",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Three",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1188.5,
+     "exec_ms": 225.78,
+     "click_point": [
+      1267.6,
+      441.2
+     ],
+     "click_point_local": [
+      649.6,
+      350.2
+     ],
+     "target_text": "Add Three",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "saf_2x5",
+   "app": "Safari",
+   "expect": "10",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    ".•• •.",
+    "Add One",
+    "file://~/claude-code/scratch/pipeline/results/",
+    "E2E Counter",
+    "Total: 10",
+    "Add Two",
+    "Add Three",
+    "Add Five",
+    "• +O",
+    "Clear Total"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8420_1797912230993.png",
+   "steps": [
+    {
+     "instruction": "Click Clear Total",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1397.6,
+     "exec_ms": 483.83,
+     "click_point": [
+      1735.2,
+      443.5
+     ],
+     "click_point_local": [
+      1117.2,
+      352.5
+     ],
+     "target_text": "Clear Total",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1920.2,
+     "exec_ms": 201.75,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1212.8,
+     "exec_ms": 239.64,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1154.3,
+     "exec_ms": 214.9,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1287.3,
+     "exec_ms": 239.68,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1155.0,
+     "exec_ms": 199.61,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "saf_5_1_2",
+   "app": "Safari",
+   "expect": "8",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    ".•• •.",
+    "Add One",
+    "file://~/claude-code/scratch/pipeline/results/",
+    "E2E Counter",
+    "Total: 8",
+    "Add Two",
+    "Add Three",
+    "Add Five",
+    "• +O",
+    "Clear Total"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8420_1797912239430.png",
+   "steps": [
+    {
+     "instruction": "Click Clear Total",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1909.2,
+     "exec_ms": 486.65,
+     "click_point": [
+      1735.2,
+      443.5
+     ],
+     "click_point_local": [
+      1117.2,
+      352.5
+     ],
+     "target_text": "Clear Total",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Five",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1211.4,
+     "exec_ms": 250.92,
+     "click_point": [
+      1500.3,
+      442.2
+     ],
+     "click_point_local": [
+      882.3,
+      351.2
+     ],
+     "target_text": "Add Five",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add One",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1535.2,
+     "exec_ms": 220.0,
+     "click_point": [
+      810.4,
+      444.3
+     ],
+     "click_point_local": [
+      192.4,
+      353.3
+     ],
+     "target_text": "Add One",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1656.9,
+     "exec_ms": 227.85,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "saf_3_5_5",
+   "app": "Safari",
+   "expect": "13",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    ".•••.",
+    "• +O",
+    "¡QX BRiASU HE BB",
+    "E2E Counter",
+    "Total: 13",
+    "Add One",
+    "file://~/claude-code/scratch/pipeline/results/",
+    "Add Two",
+    "Add Three",
+    "Add Five",
+    "Clear Total"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8420_1797912246740.png",
+   "steps": [
+    {
+     "instruction": "Click Clear Total",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1688.3,
+     "exec_ms": 533.38,
+     "click_point": [
+      1735.2,
+      443.5
+     ],
+     "click_point_local": [
+      1117.2,
+      352.5
+     ],
+     "target_text": "Clear Total",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Three",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1177.3,
+     "exec_ms": 214.04,
+     "click_point": [
+      1267.6,
+      441.2
+     ],
+     "click_point_local": [
+      649.6,
+      350.2
+     ],
+     "target_text": "Add Three",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Five",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1129.7,
+     "exec_ms": 199.33,
+     "click_point": [
+      1499.3,
+      443.2
+     ],
+     "click_point_local": [
+      881.3,
+      352.2
+     ],
+     "target_text": "Add Five",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Five",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1188.1,
+     "exec_ms": 236.62,
+     "click_point": [
+      1500.3,
+      442.2
+     ],
+     "click_point_local": [
+      882.3,
+      351.2
+     ],
+     "target_text": "Add Five",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "saf_2_2_2_1",
+   "app": "Safari",
+   "expect": "7",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    ".•••",
+    "Add One",
+    "file://~/claude-code/scratch/pipeline/results/",
+    "E2E Counter",
+    "Total: 7",
+    "Add Two",
+    "Add Three",
+    "Add Five",
+    "• +O",
+    "Clear Total"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8420_1797912255190.png",
+   "steps": [
+    {
+     "instruction": "Click Clear Total",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1484.7,
+     "exec_ms": 564.54,
+     "click_point": [
+      1735.1,
+      443.2
+     ],
+     "click_point_local": [
+      1117.1,
+      352.2
+     ],
+     "target_text": "Clear Total",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1182.1,
+     "exec_ms": 212.9,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1154.2,
+     "exec_ms": 204.42,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add Two",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1144.8,
+     "exec_ms": 222.67,
+     "click_point": [
+      1032.8,
+      443.2
+     ],
+     "click_point_local": [
+      414.8,
+      352.2
+     ],
+     "target_text": "Add Two",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add One",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1195.3,
+     "exec_ms": 209.01,
+     "click_point": [
+      810.4,
+      443.2
+     ],
+     "click_point_local": [
+      192.4,
+      352.2
+     ],
+     "target_text": "Add One",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    }
+   ]
+  },
+  {
+   "id": "saf_1x6",
+   "app": "Safari",
+   "expect": "6",
+   "success": true,
+   "executed_all": true,
+   "error": null,
+   "display_texts": [
+    ".•••",
+    "Add One",
+    "file://~/claude-code/scratch/pipeline/results/",
+    "E2E Counter",
+    "Total: 6",
+    "Add Two",
+    "Add Three",
+    "Add Five",
+    "• +O",
+    "Clear Total"
+   ],
+   "verify_frame": "~/claude-code/scratch/pipeline/results/frames/frame_win_8420_1797912266135.png",
+   "steps": [
+    {
+     "instruction": "Click Clear Total",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1386.9,
+     "exec_ms": 471.28,
+     "click_point": [
+      1735.2,
+      443.5
+     ],
+     "click_point_local": [
+      1117.2,
+      352.5
+     ],
+     "target_text": "Clear Total",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add One",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1173.7,
+     "exec_ms": 215.74,
+     "click_point": [
+      810.4,
+      444.3
+     ],
+     "click_point_local": [
+      192.4,
+      353.3
+     ],
+     "target_text": "Add One",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add One",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1134.8,
+     "exec_ms": 200.21,
+     "click_point": [
+      810.4,
+      443.2
+     ],
+     "click_point_local": [
+      192.4,
+      352.2
+     ],
+     "target_text": "Add One",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add One",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1140.0,
+     "exec_ms": 203.02,
+     "click_point": [
+      810.4,
+      443.2
+     ],
+     "click_point_local": [
+      192.4,
+      352.2
+     ],
+     "target_text": "Add One",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add One",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1132.7,
+     "exec_ms": 207.73,
+     "click_point": [
+      810.4,
+      443.2
+     ],
+     "click_point_local": [
+      192.4,
+      352.2
+     ],
+     "target_text": "Add One",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add One",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1157.5,
+     "exec_ms": 212.44,
+     "click_point": [
+      810.4,
+      443.2
+     ],
+     "click_point_local": [
+      192.4,
+      352.2
+     ],
+     "target_text": "Add One",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    },
+    {
+     "instruction": "Click Add One",
+     "route": "rule",
+     "executed": true,
+     "simulated": false,
+     "see_to_click_ms": 1130.9,
+     "exec_ms": 212.38,
+     "click_point": [
+      810.4,
+      443.2
+     ],
+     "click_point_local": [
+      192.4,
+      352.2
+     ],
+     "target_text": "Add One",
+     "target_source": "ocr",
+     "ok": null,
+     "error": null
+    }
+   ]
+  }
+ ],
+ "caveats": "20-task benchmark (12 Calculator arithmetic on AX-first; 8 Safari local counter fixture on OCR SoM). Per-step instructions given explicitly (not autonomous planning); short click instructions may use RuleSelector fast path (see by_route). Success = all steps real clicks + OCR verification of actual app display state post-task. Local fixture is not a public benchmark; single-machine self-reported. Calculator window has Chinese-localized AX labels."
+}
