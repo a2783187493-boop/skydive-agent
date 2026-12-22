@@ -6,13 +6,15 @@
 [![verify-before-done](https://img.shields.io/badge/verify--before--done-%2B2.83pt-16a34a.svg)](#headline-results)
 [![OSWorld small39](https://img.shields.io/badge/OSWorld%20small39-9%2F39%20baseline-6b7280.svg)](#osworld-small39-a-negative-result-line)
 
-**A multi-step GUI agent loop with guards, a deterministic headless desktop to test it on (MockOS), a 16-task hard suite (MockOS-Hard) and an OSWorld adapter — 98.25% on clean MockOS 51 (N=28), 192/192 = 100% on MockOS-Hard 16 once a guard bug was fixed, and a stop-loss post-mortem for OSWorld small39.**
+**A multi-step GUI agent loop with guards, a synthetic headless desktop (MockOS) regression suite, a 16-task hard suite and an OSWorld adapter — self-reported 98.25% on synthetic clean MockOS 51 (N=28) and 16/16 on synthetic MockOS-Hard; real-environment OSWorld small39 baseline was 9/39 = 23.1% (stop-loss).**
 
 The loop: text or screenshot observation → planner LLM emits one JSON action → an executor resolves
 `click(target)` (AX-first local resolver, vision-grounder fallback) → env action → feedback + memory →
 guards → `done` → **exact predicate over ground-truth environment state** (not pixels, not an LLM judge).
 Everything here is evaluation harness code; results are self-reported from our own runs, and the
 negative results (small planner 0/16, OSWorld stop-loss) are kept in the repo next to the wins.
+
+> **Honest status (2026-12-22):** MockOS and MockOS-Hard are synthetic regression environments, not evidence of real-world generalization. Real-environment multi-step evidence is limited to OSWorld small39 (9/39 = 23.1% baseline) and was stopped; no real macOS multi-step success-rate/p95 has been measured yet.
 
 ![demo](demo/demo.gif)
 
